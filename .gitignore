@@ -1,0 +1,56 @@
+﻿# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+# Environment files (secrets)
+.env
+.env.local
+.env.*.local
+
+# Build / output
+dist/
+build/
+coverage/
+logs/
+*.log
+
+# TypeScript
+*.tsbuildinfo
+
+# Dependency directories
+.pnp/
+.pnp.js
+
+# Editor directories and files
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python (if any)
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Visual Studio
+.vs/
+
+# OneDrive temporary files
+~$*
+~*.tmp
+
+# Certificates and keys
+*.pem
+*.key
+
+# Misc
+coverage/
